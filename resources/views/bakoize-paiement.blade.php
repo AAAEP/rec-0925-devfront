@@ -9,7 +9,7 @@
 <body class="">
     <x-header />
     <main class="flex gap-4 px-20 py-18 justify-between" >
-        <div>
+        <div class="basis-[50%]" >
             <x-form/>
     <x-address/>
     <x-payment/>
