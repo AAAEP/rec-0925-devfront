@@ -8,7 +8,8 @@
             <div class="flex items-center">
                 <div class="flex-shrink-0">
                     <svg class="h-10 w-10 text-red-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                     </svg>
                 </div>
                 <div class="ml-3">
@@ -31,41 +32,26 @@
                 <div>
                     <label for="nom-prenom" class="sr-only">Nom Prénom</label>
                     <div class="relative">
-                    
-                        <input
-                            type="text"
-                            id="nom-prenom"
-                            name="nom-prenom"
-                            placeholder="Nom Prénom"
-                            class="block w-full  py-3 pl-4 border border-gray-300 rounded-md placeholder-[#2A2A2A] text-[#2A2A2A] focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#F2F2F2]"
-                        />
+
+                        <input type="text" id="nom-prenom" name="nom-prenom" placeholder="Nom Prénom"
+                            class="block w-full  py-3 pl-4 border border-gray-300 rounded-md placeholder-[#2A2A2A] text-[#2A2A2A] focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#F2F2F2]" />
                     </div>
                 </div>
 
                 <div>
                     <label for="email" class="sr-only">Email</label>
                     <div class="relative">
-                        
-                        <input
-                            type="email"
-                            id="email"
-                            name="email"
-                            placeholder="Email"
-                            class="block w-full pl-4 pr-3 py-3 border border-gray-300 rounded-md placeholder-[#2A2A2A] text-[#2A2A2A] focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#F2F2F2]"
-                        />
+
+                        <input type="email" id="email" name="email" placeholder="Email"
+                            class="block w-full pl-4 pr-3 py-3 border border-gray-300 rounded-md placeholder-[#2A2A2A] text-[#2A2A2A] focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#F2F2F2]" />
                     </div>
                 </div>
 
                 <div>
                     <label for="telephone" class="sr-only">Numéro de téléphone</label>
                     <div class="relative">
-                        <input
-                            type="tel"
-                            id="telephone"
-                            name="telephone"
-                            placeholder="Numéro de téléphone"
-                            class="block w-full pl-4 pr-3 py-3 border border-gray-300 rounded-md placeholder-[#2A2A2A] text-[#2A2A2A] focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#F2F2F2]"
-                        />
+                        <input type="tel" id="telephone" name="telephone" placeholder="Numéro de téléphone"
+                            class="block w-full pl-4 pr-3 py-3 border border-gray-300 rounded-md placeholder-[#2A2A2A] text-[#2A2A2A] focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#F2F2F2]" />
                     </div>
                 </div>
             </div>

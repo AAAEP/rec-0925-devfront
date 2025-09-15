@@ -1,11 +1,11 @@
-<header class="bg-white shadow px-20 py-6 flex items-center">
-    <div class="flex items-center space-x-4">
-        <img src="images/logo.png" alt="AAAEP" class="h-10">
-    </div>
+<header class="bg-white shadow px-4 sm:px-10 lg:px-20 py-4 sm:py-6 flex items-center">
+  <div class="flex items-center space-x-3 sm:space-x-4">
+    <img src="images/logo.png" alt="Logo AAAEP" class="h-8 sm:h-10 lg:h-12">
+  </div>
 </header>
 
-<div class=" bg-white px-20 py-6 shadow-lg mt-1">
-    <h1 class=" font-bold text-2xl text-[#36578A]">
-        Test psychotechnique pour permis de conduire à Montgeron
-    </h1>
-</div>
+<section class="bg-white px-4 sm:px-10 lg:px-20 py-6 sm:py-8 shadow-md lg:shadow-lg mt-1">
+  <h1 class="font-bold text-xl sm:text-2xl lg:text-3xl text-[#36578A] leading-snug">
+    Test psychotechnique pour permis de conduire à Montgeron
+  </h1>
+</section>
