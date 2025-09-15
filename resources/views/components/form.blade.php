@@ -1,10 +1,10 @@
 <div>
     <div class="  rounded-lg ">
-        <h1 class="text-2xl font-semibold text-[#2A2A2A] mb-6">
+        <h1 class="text-2xl font-semibold text-[#2A2A2A] mb-4">
             Confirmer et payer
         </h1>
 
-        <div class=" border rounded-lg border-gray-300  p-4 mb-6">
+        <div class=" border rounded-lg border-gray-50 shadow p-4 mb-6">
             <div class="flex items-center">
                 <div class="flex-shrink-0">
                     <svg class="h-10 w-10 text-red-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -15,7 +15,7 @@
                     <p class="text-lg font-lg ">
                         Date de réservation en forte demande
                     </p>
-                    <p class="text-lg  mt-1">
+                    <p class="text-lg ">
                         Les réservations sont fréquentes pour ce centre
                     </p>
                 </div>
@@ -23,7 +23,7 @@
         </div>
 
         <div class="mb-6">
-            <h2 class="text-xl font-bold text-[#2A2A2A] mb-4">
+            <h2 class="text-xl font-bold text-[#2A2A2A] mb-4 mt-6">
                 Vos informations personnelles
             </h2>
 

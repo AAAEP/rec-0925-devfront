@@ -1,6 +1,6 @@
 <div>
     <div class="  border-t-gray-300 border-t-1 bg-white py-6">
-        <h1 class="text-2xl  text-[#2A2A2A] mb-6 pb-4 ">
+        <h1 class="text-2xl  text-[#2A2A2A] pb-4 ">
             Votre test psychotechnique
         </h1>
 
@@ -12,10 +12,10 @@
                     </svg>
                 </div>
                 <div>
-                    <p class="text-lg font-medium text-[#000000] mb-1">
+                    <p class="text-lg font-medium text-[#000000] mb-1  ">
                         Date
                     </p>
-                    <p class="text-sm text-[000000]">
+                    <p class="text-sm font-extralight text-[000000]">
                         12 mai 2025
                     </p>
                 </div>
@@ -28,7 +28,7 @@
                     </svg>
                 </div>
                 <div>
-                    <p class="text-lg font-medium text-[#000000] mb-1">
+                    <p class="text-lg font-medium text-[#000000] mb-1  ">
                         Horaire
                     </p>
                     <p class="text-sm text-[000000]">
@@ -45,7 +45,7 @@
                     </svg>
                 </div>
                 <div>
-                    <p class="text-lg font-medium text-[#000000] mb-1">
+                    <p class="text-lg font-medium text-[#000000] mb-1  ">
                         Adresse
                     </p>
                     <p class="text-sm text-[000000]">

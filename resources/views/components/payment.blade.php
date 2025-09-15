@@ -1,6 +1,6 @@
 <div>
     <div class=" bg-white border-t-gray-200 border-t-1 pt-6">
-        <div class="mb-6 pb-4 ">
+        <div class="mb-6  ">
             <h1 class="text-2xl  text-[#2A2A2A] mb-2">
                 Choisissez votre moyen de paiement
             </h1>
@@ -56,10 +56,10 @@
 
         <button
             type="button"
-            class="w-full bg-[#BF2A6B] hover:bg-pink-700 text-white font-semibold py-4 px-6 rounded-lg transition-colors duration-200 flex items-center justify-center space-x-2"
+            class="w-full bg-[#BF2A6B] hover:bg-pink-700 hover:cursor-pointer text-white font-semibold py-4 px-6 rounded-lg transition-colors duration-200 flex items-center justify-center space-x-2"
         >
-            <span>Je réserve mon test psychotechnique</span>
-            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <span class="text-xl" >Je réserve mon test psychotechnique</span>
+            <svg class="h-10 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
         </button>
