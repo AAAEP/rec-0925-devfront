@@ -6,15 +6,19 @@
     <title>Completez votre réservation</title>
     @vite('resources/css/app.css')
 </head>
-<body class="bg-gray-50 text-gray-800">
+<body class="">
     <x-header />
-
-    <main class="container mx-auto px-4 py-8">
-         
+    <main class="flex gap-4 justify-between" >
+        <div>
+            <x-form/>
+    <x-address/>
+    <x-payment/>
+        </div>
+        <div class="basis-[50%] flex justify-center" >
+            <x-informations/>
+        </div>
     </main>
 
-    <footer class="p-4 bg-white text-center text-gray-500">
-        © 2025 Bakoize
-    </footer>
+
 </body>
 </html>
