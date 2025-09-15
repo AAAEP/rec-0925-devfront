@@ -17,12 +17,7 @@
                 <input type="radio" name="payment" value="card" class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300">
                 <div class="flex items-center space-x-3">
                     <div class="flex space-x-1">
-                        <div class="w-8 h-5 bg-blue-600 rounded text-white text-xs flex items-center justify-center font-bold">
-                            VISA
-                        </div>
-                        <div class="w-8 h-5 bg-red-500 rounded text-white text-xs flex items-center justify-center font-bold">
-                            MC
-                        </div>
+                        <img src="/images/carte-visa.png" alt="" srcset="">
                     </div>
                     <span class="text-gray-900 font-medium text-xl">Carte bancaire</span>
                 </div>
@@ -32,7 +27,7 @@
                 <input type="radio" name="payment" value="applepay" class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300">
                 <div class="flex items-center space-x-3">
                     <div class="w-8 h-5 bg-black rounded text-white text-xs flex items-center justify-center font-bold">
-                        🍎
+                        <img src="/images/apple-pay.png" alt="" srcset="">
                     </div>
                     <span class="text-gray-900 text-xl font-medium">Apple Pay</span>
                 </div>
@@ -42,7 +37,7 @@
                 <input type="radio" name="payment" value="paypal" class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300">
                 <div class="flex items-center space-x-3">
                     <div class="w-8 h-5 bg-blue-500 rounded text-white text-xs flex items-center justify-center font-bold">
-                        PP
+                        <img src="/images/paypal.png" alt="" srcset="">
                     </div>
                     <span class="text-gray-900 text-xl font-medium">Paypal</span>
                 </div>
@@ -52,7 +47,7 @@
                 <input type="radio" name="payment" value="alma" class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300">
                 <div class="flex items-center space-x-3">
                     <div class="w-8 h-5 bg-teal-600 rounded text-white text-xs flex items-center justify-center font-bold">
-                        AL
+                        <img src="/images/alma.png" alt="">
                     </div>
                     <span class="text-gray-900 text-xl font-medium">Alma</span>
                 </div>
@@ -64,7 +59,6 @@
             class="w-full bg-[#BF2A6B] hover:bg-pink-700 text-white font-semibold py-4 px-6 rounded-lg transition-colors duration-200 flex items-center justify-center space-x-2"
         >
             <span>Je réserve mon test psychotechnique</span>
-            <!-- Heroicon: arrow-right -->
             <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
