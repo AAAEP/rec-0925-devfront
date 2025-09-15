@@ -8,7 +8,7 @@
 </head>
 <body class="">
     <x-header />
-    <main class="flex gap-4 justify-between" >
+    <main class="flex gap-4 px-20 py-18 justify-between" >
         <div>
             <x-form/>
     <x-address/>

@@ -6,19 +6,20 @@
     <title>Completez votre réservation</title>
     @vite('resources/css/app.css')
 </head>
-<body class="bg-gray-50 flex flex-col h-screen justify-between  text-gray-800">
+<body class="bg-gray-50  flex flex-col h-screen justify-between  text-gray-800">
     <x-header />
-    <main class="container   mx-auto px-4 py-8">
-        <div class="px-6 text-[#383838] pt-[65px] pb-[58px] text-2xl " >
-            Complétez votre reservation
+    <main class=" px-20 ">
+        <div class=" text-[#383838] pt-18 pb-10 text-2xl " >
+            Complétez votre réservation
         </div>
-        <div class="flex justify-between " >
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:grid-col-2 " >
             <x-card />
             <x-card2 />
             <x-card3 />
         </div>
     </main>
     <x-footer />
+    <div class="min-h-[144px] mt-4" ></div>
 
 </body>
 </html>
