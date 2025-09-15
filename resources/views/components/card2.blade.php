@@ -1,4 +1,4 @@
-<div class="bg-white rounded-2xl shadow-md  overflow-hidden border-2 border-[#0DBC0D] min-w-[305px]" >
+<div class="bg-white rounded-2xl shadow-md  overflow-hidden border-4 border-[#0DBC0D] min-w-[305px]" >
         <div class="bg-[#0DBC0D] h-[80px] px-6 py-4 text-center text-white">
             <h2 class="text-lg font-semibold mb-1">Assurance</h2>
             <p class="text-sm font-normal opacity-95">Votre test psychotechnique sans stress</p>

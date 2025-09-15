@@ -11,7 +11,7 @@
                 </div>
                 <p class="text-[#2C2C2C] text-md mb-8">À peine le prix de 4 pizzas</p>
                 <div class="flex justify-center text-xl" >
-                    <button class="w-full shadow-md bg-[#36578A] hover:bg-blue-700 text-white font-medium py-4 px-6 rounded-lg transition-all duration-200 text-sm flex items-center justify-center gap-2">
+                    <button class="w-[80%] shadow-md bg-[#36578A] hover:bg-blue-700 text-white font-medium py-4 px-6 rounded-lg transition-all duration-200 text-sm flex items-center justify-center gap-2">
                     <div class="h-[20px] w-[20px] bg-white rounded-full"></div>
                     <div class="text-xl" >
                         Sélectionner
