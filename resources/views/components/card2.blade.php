@@ -12,7 +12,7 @@
             <p class="text-[#2C2C2C] text-md mb-8">À peine le prix d'un resto</p>
             <div class="flex justify-center ">
                 <button
-                    class="w-[80%] hover:cursor-pointer shadow-md bg-[#0DBC0D]  hover:bg-green-600 text-white font-bold py-4 px-6 rounded-lg transition-all duration-200 text-sm flex items-center justify-center gap-2">
+                    class="w-[60%] hover:cursor-pointer shadow-md bg-[#0DBC0D]  hover:bg-green-600 text-white font-bold py-4 px-6 rounded-lg transition-all duration-200 text-sm flex items-center justify-center gap-2">
                     <div class=" rounded-full">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
                             <path fill-rule="evenodd"

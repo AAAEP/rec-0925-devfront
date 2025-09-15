@@ -15,7 +15,7 @@
         <div class=" text-[#383838] pt-18 pb-10 text-2xl max-sm:text-xl ">
             Complétez votre réservation
         </div>
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:grid-col-2 ">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-14 sm:grid-col-2 ">
             <x-card />
             <x-card2 />
             <x-card3 />
