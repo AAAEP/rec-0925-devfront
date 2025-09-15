@@ -16,3 +16,6 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('welcome');
 });
+
+Route::view('/bakoize-completez-votre-reservation', 'bakoize-completez-votre-reservation');
+Route::view('/bakoize-paiement', 'bakoize-paiement');
