@@ -23,7 +23,7 @@
         </div>
 
         <div class="mb-6">
-            <h2 class="text-xl font-bold text-gray-900 mb-4">
+            <h2 class="text-xl font-bold text-[#2A2A2A] mb-4">
                 Vos informations personnelles
             </h2>
 
@@ -37,7 +37,7 @@
                             id="nom-prenom"
                             name="nom-prenom"
                             placeholder="Nom Prénom"
-                            class="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-md placeholder-gray-500 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-gray-100"
+                            class="block w-full  py-3 pl-4 border border-gray-300 rounded-md placeholder-[#2A2A2A] text-[#2A2A2A] focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#F2F2F2]"
                         />
                     </div>
                 </div>
@@ -51,7 +51,7 @@
                             id="email"
                             name="email"
                             placeholder="Email"
-                            class="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-md placeholder-gray-500 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-gray-100"
+                            class="block w-full pl-4 pr-3 py-3 border border-gray-300 rounded-md placeholder-[#2A2A2A] text-[#2A2A2A] focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#F2F2F2]"
                         />
                     </div>
                 </div>
@@ -64,7 +64,7 @@
                             id="telephone"
                             name="telephone"
                             placeholder="Numéro de téléphone"
-                            class="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-md placeholder-gray-500 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-gray-100"
+                            class="block w-full pl-4 pr-3 py-3 border border-gray-300 rounded-md placeholder-[#2A2A2A] text-[#2A2A2A] focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#F2F2F2]"
                         />
                     </div>
                 </div>
