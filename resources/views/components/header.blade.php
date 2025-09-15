@@ -4,8 +4,8 @@
     </div>
 </header>
 
-<div class="px-6 py-4 bg-white">
-    <h1 class="text-xl shadow-lg h-[121px] font-medium text-[#36578A]">
+<div class=" bg-white">
+    <h1 class="text-lg px-6 py-4 shadow-xl h-[121px] flex items-center top-8 font-medium text-[#36578A]">
         Test psychotechnique pour permis de conduire à Montgeron
     </h1>
 </div>
