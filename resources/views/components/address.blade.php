@@ -1,5 +1,5 @@
 <div>
-    <div class="  border-t-gray-300 border-t-1 bg-white  p-6">
+    <div class="  border-t-gray-300 border-t-1 bg-white py-6">
         <h1 class="text-2xl  text-[#2A2A2A] mb-6 pb-4 ">
             Votre test psychotechnique
         </h1>

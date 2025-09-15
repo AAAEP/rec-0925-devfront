@@ -1,14 +1,14 @@
 <div>
-    <div class="max-w-md mx-auto bg-white border-t-gray-200 border-t-1 p-6">
+    <div class=" bg-white border-t-gray-200 border-t-1 pt-6">
         <div class="mb-6 pb-4 ">
-            <h1 class="text-xl font-semibold text-gray-900 mb-2">
+            <h1 class="text-2xl  text-[#2A2A2A] mb-2">
                 Choisissez votre moyen de paiement
             </h1>
-            <div class="flex items-center space-x-2 text-sm text-gray-600">
+            <div class="flex items-center space-x-2 text-sm text-black">
                 <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H7a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
                 </svg>
-                <span class="font-medium">100% SÉCURISÉ</span>
+                <span class=" text-[#2A2A2A]">100% SÉCURISÉ</span>
             </div>
         </div>
 
@@ -24,7 +24,7 @@
                             MC
                         </div>
                     </div>
-                    <span class="text-gray-900 font-medium">Carte bancaire</span>
+                    <span class="text-gray-900 font-medium text-xl">Carte bancaire</span>
                 </div>
             </label>
 
@@ -34,7 +34,7 @@
                     <div class="w-8 h-5 bg-black rounded text-white text-xs flex items-center justify-center font-bold">
                         🍎
                     </div>
-                    <span class="text-gray-900 font-medium">Apple Pay</span>
+                    <span class="text-gray-900 text-xl font-medium">Apple Pay</span>
                 </div>
             </label>
 
@@ -44,7 +44,7 @@
                     <div class="w-8 h-5 bg-blue-500 rounded text-white text-xs flex items-center justify-center font-bold">
                         PP
                     </div>
-                    <span class="text-gray-900 font-medium">Paypal</span>
+                    <span class="text-gray-900 text-xl font-medium">Paypal</span>
                 </div>
             </label>
 
@@ -54,7 +54,7 @@
                     <div class="w-8 h-5 bg-teal-600 rounded text-white text-xs flex items-center justify-center font-bold">
                         AL
                     </div>
-                    <span class="text-gray-900 font-medium">Alma</span>
+                    <span class="text-gray-900 text-xl font-medium">Alma</span>
                 </div>
             </label>
         </div>
