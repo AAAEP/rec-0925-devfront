@@ -1,7 +1,7 @@
 <header class="bg-white shadow px-4 sm:px-10 lg:px-20 py-4 sm:py-6 flex items-center">
-  <div class="flex items-center space-x-3 sm:space-x-4">
+  <a href="/bakoize-completez-votre-reservation" class="flex items-center space-x-3 sm:space-x-4">
     <img src="images/logo.png" alt="Logo AAAEP" class="h-8 sm:h-10 lg:h-12">
-  </div>
+  </a>
 </header>
 
 <section class="bg-white px-4 sm:px-10 lg:px-20 py-6 sm:py-8 shadow-md lg:shadow-lg mt-1">
