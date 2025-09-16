@@ -27,7 +27,7 @@
             <div class="text-white text-2xl sm:text-4xl font-bold">135€</div>
         </div>
 
-        <button class="bg-[#BF2A6B] hover:cursor-pointer w-full  lg:w-48 
+        <a href="/bakoize-paiement" class="bg-[#BF2A6B] hover:cursor-pointer w-full  lg:w-48 
                        hover:bg-pink-600 text-white font-semibold 
                        px-6 sm:px-8 py-3 sm:py-4 rounded-lg 
                        transition-colors duration-200 flex justify-center items-center gap-3">
@@ -38,6 +38,6 @@
                     clip-rule="evenodd" />
             </svg>
 
-        </button>
+        </a>
     </div>
 </div>
